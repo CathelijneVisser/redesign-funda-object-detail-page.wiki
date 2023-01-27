@@ -5,7 +5,7 @@ Ik ben naar funda gegaan en ik heb daar een briefing over het bedrijf en de opdr
 
 
 ## Ontwerpen
-Ik vond het ontwerpen erg moeilijk, ik zat te veel in het design van de website die er al was te denken wat je ook goed terug kan zien in mijn uiteindelijke design. Ik heb dingen verplaatsen en wegehaalt maar het is geen compleet ander design geworden.
+Ik vond het ontwerpen erg moeilijk, ik zat te veel in het design van de website die er al was te denken wat je ook goed terug kan zien in mijn uiteindelijke design. Ik heb dingen verplaatsen en wegehaalt maar het is geen compleet ander design geworden. 
 
 <img scr="https://user-images.githubusercontent.com/112855711/213664430-6d7526dd-a073-4600-9e1d-3d6ac9a0d7fd.png" alt="">
 
@@ -15,7 +15,7 @@ Ik vond het ontwerpen erg moeilijk, ik zat te veel in het design van de website 
 Ik had voor bij het bouwen een API en json file gekregen, maar ik weet niet hoe ik daat informatie uit kan halen. Dus ik heb handmatige de informatie in mijn HTML gezet. Ik heb veel moeite met de header gehad. Ik heb voor de kenmerken lijst een dl, dt en dd gemaakt. Ik heb er een kleine animatie in gezet in de footer.
 
 ## Integreren
-Ik heb de website via github pages live gezet.
+Ik heb de website via github pages live gezet. En ik heb mijn website voor het bedrijf gepresenteerd.
 
 ## Testen
 Ik heb 2x een code en design review op school gedaan, en ik heb feedback van het bedrijf zelf gekregen.
