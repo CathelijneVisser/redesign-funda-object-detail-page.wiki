@@ -20,3 +20,4 @@ Ik heb de website via github pages live gezet. En ik heb mijn website voor het b
 ## Testen
 Ik heb 2x een code en design review op school gedaan, en ik heb feedback van het bedrijf zelf gekregen.
 Van de code en design reviews op school heb ik beide keren issues gekregen waarmee ik veder mijn site en code kon verbeteren. 
+Ik heb ook een lighthouse test gedaan en zo veel mogelijk problemen opgelost maar ik ben nog niet aan alle problemen toegekomen.
