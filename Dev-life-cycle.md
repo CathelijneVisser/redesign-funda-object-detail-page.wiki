@@ -1,6 +1,6 @@
 
 ## Analyseren
-Ik ben naar funda gegaan en ik heb daar een briefing over het bedrijf en de opdracht gekregen en daarna hebben ze ons een rondleiding gegeven. Tijdens de briefing ging het voornamelijk over het bedrijf zelf, ik had hier beter op moeten reageren door vragen te stellen. Daarna heb ik een debriefing gemaakt over het bedrijf en over de opdracht. Die staat in een andere pagina in de wiki. 
+Ik ben naar funda gegaan en ik heb daar een briefing over het bedrijf en de opdracht gekregen en daarna hebben ze ons een rondleiding gegeven. Tijdens de briefing ging het voornamelijk over het bedrijf zelf, ik had hier beter op moeten reageren door vragen te stellen. Daarna heb ik een debriefing gemaakt over het bedrijf en over de opdracht. De debriefing is hier te vinden: https://github.com/CathelijneVisser/redesign-funda-object-detail-page/wiki/Debriefing-Funda.
 
 
 
