@@ -7,7 +7,7 @@ Ik ben naar funda gegaan en ik heb daar een briefing over het bedrijf en de opdr
 ## Ontwerpen
 Ik vond het ontwerpen erg moeilijk, ik zat te veel in het design van de website die er al was te denken wat je ook goed terug kan zien in mijn uiteindelijke design. Ik heb dingen verplaatsen en wegehaalt maar het is geen compleet ander design geworden. Ik heb meerder schetsten gemaakt die ook allemaal van elkaar verschillen en ik heb van elke schets dingen gepakt die ik fijn vond aan de schets.
 
-<img scr="https://user-images.githubusercontent.com/112855711/213664430-6d7526dd-a073-4600-9e1d-3d6ac9a0d7fd.png" alt="">
+<img scr="https://user-images.githubusercontent.com/112855711/213664430-6d7526dd-a073-4600-9e1d-3d6ac9a0d7fd.png" alt="" width=50%>
 
 <img src="https://user-images.githubusercontent.com/112855711/213664864-cf02bfa3-73ce-4c64-ac19-5958d839705f.png" alt="" width=30%>
 
