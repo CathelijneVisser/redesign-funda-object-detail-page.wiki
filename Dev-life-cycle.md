@@ -11,6 +11,10 @@ Ik vond het ontwerpen erg moeilijk, ik zat te veel in het design van de website 
 
 <img src="https://user-images.githubusercontent.com/112855711/213664864-cf02bfa3-73ce-4c64-ac19-5958d839705f.png" alt="" width=30%>
 
+<img src="https://user-images.githubusercontent.com/112855711/216291841-3a438b1b-1104-4fd1-9f5d-fe6f95fcc91e.jpg" alt="" width=30%>
+
+<img src="https://user-images.githubusercontent.com/112855711/216291855-aa072d57-db2d-458e-a4c8-30f1c05d4ee2.jpg" alt="" width=30%>
+
 ## Bouwen
 Ik had voor bij het bouwen een API en json file gekregen, maar ik weet niet hoe ik daat informatie uit kan halen. Dus ik heb handmatige de informatie in mijn HTML gezet. Ik heb veel moeite met de header gehad. Ik heb voor de kenmerken lijst een dl, dt en dd gemaakt. Ik heb er een kleine animatie in gezet in de footer.
 
